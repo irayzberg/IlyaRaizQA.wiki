@@ -5,3 +5,10 @@ Attaching the link of a web-version of a bank for testing: [idemo.bspb](https://
 ## Software under testing (SUT):
 
 The decomposition of the list of functions is presented in a google doc: [SUT](https://docs.google.com/document/d/1MQleQ6bz5vrmy_yQZkf7Lf8Oy5-wAexiy3mmRhVpg6Q/edit?usp=sharing)
+
+## The list of priority functions and components that are involved in the work:
+
+Authorization
+Accounts
+Payments
+Messages
