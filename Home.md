@@ -21,4 +21,4 @@ The decomposition of the list of functions is presented in a google doc: [SUT](h
 
 ## Test Case Examples: [Test Cases](https://github.com/irayzberg/IlyaRaizQA/wiki/Test-Cases-Examples)
 
-## Bugs Examples: 
+## Bugs Examples: [Bug 1](https://github.com/irayzberg/IlyaRaizQA/wiki/Example-of-Bugs-%E2%84%961)
