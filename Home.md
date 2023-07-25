@@ -13,11 +13,11 @@ The decomposition of the list of functions is presented in a google doc: [SUT](h
 * Payments
 * Messages
 
-## Determining the required types of testing: [Test Cases](https://github.com/irayzberg/IlyaRaizQA/wiki/Test-Cases-Examples)
+## Determining the required types of testing
 
 
 * GUI
 * Functionality
 * Сompatibility
 
-## Test Case Examples:
+## Test Case Examples: [Test Cases](https://github.com/irayzberg/IlyaRaizQA/wiki/Test-Cases-Examples)
