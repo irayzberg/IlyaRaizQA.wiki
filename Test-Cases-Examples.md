@@ -9,4 +9,11 @@
 # Testing the section Statement inside the section Accounts in the User Panel
 
 ![image](https://github.com/irayzberg/IlyaRaizQA/assets/138998620/cc36c47b-a41d-47b7-92f0-a347c7a7cf4b)
-![image](https://github.com/irayzberg/IlyaRaizQA/assets/138998620/5c97af05-ef54-410a-8c0e-2d2321dc79e1)
+![image](https://github.com/irayzberg/IlyaRaizQA/assets/138998620/024a4962-578c-4583-ab2f-f40a6c0e89bc)
+
+# Testing the section Accounts inside the section Accounts in the User Panel
+![image](https://github.com/irayzberg/IlyaRaizQA/assets/138998620/6df61349-20c7-49e7-9e5b-33bf59d8a05f)
+![image](https://github.com/irayzberg/IlyaRaizQA/assets/138998620/6a0f0776-8e77-4da2-9c83-02f2b1fc2e09)
+![image](https://github.com/irayzberg/IlyaRaizQA/assets/138998620/6d2975e2-8fa5-42f4-9a60-a624726821dc)
+
+
