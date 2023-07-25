@@ -1,2 +1,2 @@
-Attaching the link of a web-version of a bank:
-https://idemo.bspb.ru/
+Attaching the link of a web-version of a bank: [idemo.bspb](https://idemo.bspb.ru/)
+
