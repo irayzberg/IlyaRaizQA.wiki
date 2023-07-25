@@ -1,0 +1,1 @@
+The decomposition of the list of functions is presented in a google doc: [Decompositiom](https://docs.google.com/document/d/1MQleQ6bz5vrmy_yQZkf7Lf8Oy5-wAexiy3mmRhVpg6Q/edit?usp=sharing)
