@@ -14,6 +14,9 @@ The decomposition of the list of functions is presented in a google doc: [SUT](h
 * Messages
 
 ## Determining the required types of testing:
+
 * GUI
 * Functionality
 * Сompatibility
+
+## Test Case Examples:
