@@ -10,7 +10,5 @@ The decomposition of the list of functions is presented in a google doc: [SUT](h
 
 * Authorization
 * Accounts
-
-Payments
-
-Messages
+* Payments
+* Messages
