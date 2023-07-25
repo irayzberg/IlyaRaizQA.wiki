@@ -16,4 +16,13 @@
 ![image](https://github.com/irayzberg/IlyaRaizQA/assets/138998620/6a0f0776-8e77-4da2-9c83-02f2b1fc2e09)
 ![image](https://github.com/irayzberg/IlyaRaizQA/assets/138998620/6d2975e2-8fa5-42f4-9a60-a624726821dc)
 
+# Testing the section Payments in the User Panel
+![image](https://github.com/irayzberg/IlyaRaizQA/assets/138998620/21095d06-2b28-4cf2-96bc-3e1bfbc64f3a)
+![image](https://github.com/irayzberg/IlyaRaizQA/assets/138998620/6e3b1380-fc59-4137-b2bc-ca5e4cccec8f)
+
+# Testing the section Messages in the Header panel
+![image](https://github.com/irayzberg/IlyaRaizQA/assets/138998620/f837412f-8ec4-443b-91d3-510f32d69811)
+![image](https://github.com/irayzberg/IlyaRaizQA/assets/138998620/f2e3e3b5-8515-4241-94f5-23b4f0fe55ff)
+
+
 
